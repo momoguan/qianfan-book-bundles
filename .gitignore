@@ -1,0 +1,14 @@
+*
+!.gitignore
+!requirements.txt
+!README.md
+!SKILL.md
+!agents/
+!agents/openai.yaml
+!references/
+!references/*.md
+!scripts/
+!scripts/*.py
+!tests/
+!tests/test_*.py
+!SHA256SUMS
