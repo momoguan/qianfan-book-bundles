@@ -1,0 +1,4 @@
+interface:
+  display_name: "千帆图书组套上架"
+  short_description: "从价格表和规格图生成分学段商品，核对单本、三本套装和可售状态"
+  default_prompt: "请用 $qianfan-book-bundles 核对价格表、规格图和店铺现有商品，按学段组套并给出上架预检清单。"
